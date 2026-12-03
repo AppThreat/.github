@@ -239,10 +239,10 @@
       "note": "Set the column field to Horizon."
     },
     {
-      "name": "Pelorus",
+      "name": "v4.1.0",
       "layout": "BOARD_LAYOUT",
-      "filter": "milestone:\"v4.0.0 Pelorus\",\"Pelorus\",v4.0.1,v4.0.2,v4.0.3",
-      "note": "Columns by Status. Pelorus is the shared codename for the v4 work in atom, chen and edga."
+      "filter": "milestone:\"v4.1.0\"",
+      "note": "Columns by Status. v4.1.0 is the first tab and carries the unfinished v4 work that Pelorus left."
     },
     {
       "name": "v5.0.0",

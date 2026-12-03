@@ -8,7 +8,7 @@ Cross-repository plans for the AppThreat organization go in this folder. A plan 
 
 Every plan has one epic issue in the repository that does most of the work. The epic uses the organization's Epic issue type, with the same fields as the form in [cdxgen/.github ISSUE_TEMPLATE/epic.yml](https://github.com/cdxgen/.github/blob/main/ISSUE_TEMPLATE/epic.yml): Plan, Goal, Deliverables and Expected AI use. Each deliverable in the plan becomes a sub-issue of the epic, so the board shows progress as a count of finished sub-issues. See GitHub's documentation on [sub-issues](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/adding-sub-issues) and [issue types](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/managing-issue-types-in-an-organization).
 
-The epic links to the plan with a permalink that names a commit, for example `https://github.com/AppThreat/.github/blob/<commit>/plans/example.md`, so the link still resolves after the file is edited. The plan links back to the epic in its header. Work for the v4 release carries the `v4.0.0 Pelorus` milestone in its repository, which puts it in the board's Pelorus view.
+The epic links to the plan with a permalink that names a commit, for example `https://github.com/AppThreat/.github/blob/<commit>/plans/example.md`, so the link still resolves after the file is edited. The plan links back to the epic in its header. Work for the v4 line after Pelorus carries the `v4.1.0` milestone in its repository, which puts it in the board's v4.1.0 view.
 
 ## What goes where
 
