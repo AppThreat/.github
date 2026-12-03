@@ -2,7 +2,7 @@
   "title": "AppThreat roadmap",
   "owner": "AppThreat",
   "public": true,
-  "shortDescription": "Roadmap and work tracking for the AppThreat organization. See https://github.com/cdxgen/.github/tree/main/project",
+  "shortDescription": "Roadmap and work tracking for the AppThreat organization. See https://github.com/AppThreat/.github/tree/main/project",
   "repositories": [
     "AppThreat/atom",
     "AppThreat/chen",
@@ -11,7 +11,10 @@
     "AppThreat/blint-db",
     "AppThreat/edga",
     "AppThreat/atom-parsetools",
-    "AppThreat/ruby_ast_gen"
+    "AppThreat/ruby_ast_gen",
+    "AppThreat/cpg2",
+    "AppThreat/overflowdb2",
+    "AppThreat/chennai"
   ],
   "fields": [
     {
@@ -238,8 +241,14 @@
     {
       "name": "Pelorus",
       "layout": "BOARD_LAYOUT",
-      "filter": "milestone:\"v4.0.0 Pelorus\",\"Pelorus\"",
+      "filter": "milestone:\"v4.0.0 Pelorus\",\"Pelorus\",v4.0.1,v4.0.2,v4.0.3",
       "note": "Columns by Status. Pelorus is the shared codename for the v4 work in atom, chen and edga."
+    },
+    {
+      "name": "v5.0.0",
+      "layout": "BOARD_LAYOUT",
+      "filter": "milestone:\"v5.0.0\"",
+      "note": "Columns by Status. v5.0.0 is the next minor line in atom, chen and the frontends they build on."
     },
     {
       "name": "Triage",
