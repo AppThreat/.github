@@ -56,6 +56,8 @@ Milestones: atom and chen v5.0.0 unless stated.
 
 ## Order of work
 
+dep-scan 7.0.0 takes the memory-safety analyzer, post-quantum readiness and crypto reachability (the maintainer's choice on 2026-12-06). D1, D2, D3 and D7 are what it reads. D5 (sensitive-data tags) feeds the harvest-now-decrypt-later view and D6 (constant-time tags) the crypto side-channel grading, both after 7.0.0, so they are Horizon Later with no milestone, as D4 already was.
+
 D1, D2 and D7 first; D3 to D6 are independent.
 
 ## Risks and open questions
