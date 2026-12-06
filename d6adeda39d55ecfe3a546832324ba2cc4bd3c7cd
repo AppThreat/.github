@@ -1,0 +1,23 @@
+project/schema.json
+  s_fb5ff8f82cb445::t_5fa4d30d591eb6 244
+  s_fb5ff8f82cb445::t_1f0c73585e3df0 5
+  s_fb5ff8f82cb445::t_48cd33af98a923 248-252
+  s_fb5ff8f82cb445::t_faaa1ae356d475 14-17
+  s_fb5ff8f82cb445::t_514653e1a76de8 247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d6adeda39d55ecfe3a546832324ba2cc4bd3c7cd",
+  "prompts": {},
+  "sessions": {
+    "s_fb5ff8f82cb445": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "sess_d2c2af69-5672-4426-84ff-5d947e19ced4",
+        "model": "GLM-5.3-Flash"
+      },
+      "human_author": "Team AppThreat <cloud@appthreat.com>"
+    }
+  }
+}
