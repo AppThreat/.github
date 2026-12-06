@@ -1,0 +1,21 @@
+plans/vdb-platform-matching.md
+  s_7318da1b9edd46::t_88837c83bedb06 1-69
+plans/atom-analyzer-facts.md
+  s_7318da1b9edd46::t_7f3e8dcf24e9f2 1-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cc6d8b2e416de8f5ac0c28dc0b0e9768526abccf",
+  "prompts": {},
+  "sessions": {
+    "s_7318da1b9edd46": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ec4cd02e-10f8-411b-a4d1-40ff6af5049b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Prabhu Subramanian <prabhu@appthreat.com>"
+    }
+  }
+}
