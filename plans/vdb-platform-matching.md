@@ -55,6 +55,8 @@ Nothing here changes what an application scan matches by default. The upstream k
 
 ## Order of work
 
+D1 to D5 serve dep-scan's isolation and hardware-isolation analyzers, which come after dep-scan 7.0.0 (the maintainer's choice on 2026-12-06), so the epic and those issues are Horizon Later with no milestone. D4 also fixes wrong NVIDIA driver matches that users see today and can be taken up on its own. D6 serves the memory-safety analyzer and was already Horizon Later.
+
 D4 and D2 first, because they fix wrong and missing matches on data vulnerability-db already has. D1, D3 and D5 next. D6 is independent.
 
 ## Risks and open questions
