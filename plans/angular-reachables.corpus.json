@@ -1,0 +1,41 @@
+{
+  "plan": "angular-reachables.md",
+  "items": [
+    {
+      "name": "js-juice-shop-717f5efa",
+      "description": "ts, express with an angular frontend under frontend/",
+      "source": "https://github.com/juice-shop/juice-shop@717f5efa886b0417eeecb52378b03cf10567b7e2",
+      "sha256": "fe5a53e83891ee03e52be6c01ae3d5df89259355db8b7dc1cea6e560a99f48e2",
+      "sizeBytes": 33556480,
+      "license": "MIT",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/juice-shop/juice-shop"
+      }
+    },
+    {
+      "name": "js-jhipster-sample-app",
+      "description": "ts, angular frontend under src/main/webapp",
+      "source": "https://github.com/jhipster/jhipster-sample-app@cd6f935f6733d51b7051d1f50d418263ebc0dcd2",
+      "sha256": "bc18fc1fbd4bc5a1cb5166683ec95348f62abbe932d213e5a7caf516c52fbfbc",
+      "sizeBytes": 2928640,
+      "license": "Apache-2.0",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/jhipster/jhipster-sample-app"
+      }
+    },
+    {
+      "name": "js-angular-example-app",
+      "description": "ts, angular app",
+      "source": "https://github.com/Ismaestro/angular-example-app@6b47dfa03ef3a6cdd48674a68d0bd655f892e8e4",
+      "sha256": "352251c5506fb16085e9b172c2e42d14734f6cb10b761268414508091c04d785",
+      "sizeBytes": 1556480,
+      "license": "MIT, as the README at this commit says (its LICENSE file was removed in fa35c386)",
+      "storage": {
+        "kind": "repository",
+        "location": "https://github.com/Ismaestro/angular-example-app"
+      }
+    }
+  ]
+}
